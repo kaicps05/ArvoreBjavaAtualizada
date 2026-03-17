@@ -96,13 +96,13 @@ public class Main {
 
             if (folhaEscolhida[i] == valorBuscado) {
                 encontrou = true;
-                System.out.println("5. ✅ Valor encontrado na posição " + i + " da folha!");
+                System.out.println("5.  Valor encontrado na posição " + i + " da folha!");
                 break;
             }
         }
 
         if (!encontrou) {
-            System.out.println("5. ❌ Valor não encontrado na folha");
+            System.out.println("5.  Valor não encontrado na folha");
         }
     }
 }
